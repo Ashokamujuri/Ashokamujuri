@@ -1,0 +1,81 @@
+name: Refresh profile images
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile-images.yml']
+
+permissions:
+  contents: read
+
+concurrency: profile-images
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Animate public contributions
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#ff6bb5&color_dots=#343449,#793861,#ac4981,#dc599e,#ff93ce
+      - name: Render GitHub stats
+        uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+        with:
+          card: stats
+          options: 'username=Ashokamujuri&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=1f1f2e&title_color=FF6BB5&icon_color=FF6BB5&text_color=c9d1d9&ring_color=FF6BB5&include_all_commits=true&border_radius=12'
+          path: dist/stats.svg
+          fail_on_error: 'true'
+      - name: Render top languages
+        uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+        with:
+          card: top-langs
+          options: 'username=Ashokamujuri&layout=compact&theme=midnight-purple&hide_border=true&bg_color=1f1f2e&title_color=FF6BB5&text_color=c9d1d9&border_radius=12'
+          path: dist/languages.svg
+          fail_on_error: 'true'
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: profile-images
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: profile-images
+          path: dist
+      - name: Update only the generated images on the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          git init -b output images
+          cd images
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code origin refs/heads/output; then
+            git fetch --depth=1 origin output
+            git merge --ff-only FETCH_HEAD
+          fi
+          for file in stats.svg languages.svg github-contribution-grid-snake-dark.svg; do
+            test -s "../dist/$file"
+            grep -q '<svg' "../dist/$file"
+            cp "../dist/$file" .
+            git add -- "$file"
+          done
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update profile images'
+          git push origin HEAD:output
