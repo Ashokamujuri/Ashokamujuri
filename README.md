@@ -114,13 +114,14 @@ ashok = {
 
 ## 🚀 Featured Projects
 
-| 🌟 Project | 💡 What it does | 🧰 Stack |
+| Project | What it does | Links |
 |:--|:--|:--|
-| 🌐 Personal Portfolio Website | Modern React portfolio showcasing skills, projects, achievements & professional journey | React |
-| 🤖 AI Interview Preparation Assistant | AI-powered platform helping users prepare for technical interviews | AI/ML · Full Stack |
-| 📊 Student Performance Prediction System | Machine Learning project designed to predict student performance | Python · ML |
-| 💻 LeetCode Dashboard & Tracker | Interactive coding progress tracker for monitoring growth | Full Stack |
-| 📄 AI Resume Analyzer | AI-driven resume evaluation system providing personalized feedback | AI/ML · Python |
+| **StudyDash** | Plan a timetable, track tasks and review weekly coding progress. The extended version adds Firebase sync and a Gemini coding assistant. | [Repo](https://github.com/Ashokamujuri/studydash) · [Extended repo](https://github.com/Ashokamujuri/studydash2) · [Demo](https://studydash-three.vercel.app/) |
+| **ArogyaFlow** | Our team's healthcare prototype connects multilingual symptom intake with hospital, pharmacy and blood bank workflows. Top 10 of 300+ teams at Local 2 Global Hack. | [Repo](https://github.com/Ashokamujuri/ArogyaFlow) · [Demo](https://arogyaflow.onrender.com/) |
+| **CivicPulse** | Report local issues with photos and GPS, flag duplicate reports and follow municipal updates on a map. | [Repo](https://github.com/Ashokamujuri/civicpulse) |
+| **CropShield AI** | Explore simulated leaf scans, weather risks, hotspot maps and expert review in a Smart India Hackathon prototype. | [Repo](https://github.com/Ashokamujuri/sih) · [Demo](https://sih-two-umber.vercel.app/) |
+
+[Portfolio](https://my-portfolio-gamma-snowy-73.vercel.app/) · [Portfolio source](https://github.com/Ashokamujuri/MY_Portfolio) · [LeetCode](https://leetcode.com/u/ashok_265/)
 
 ---
 
