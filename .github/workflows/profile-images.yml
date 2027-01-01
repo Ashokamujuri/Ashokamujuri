@@ -35,7 +35,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
         with:
           card: top-langs
-          options: 'username=Ashokamujuri&layout=compact&theme=midnight-purple&hide_border=true&bg_color=1f1f2e&title_color=FF6BB5&text_color=c9d1d9&border_radius=12'
+          options: 'username=Ashokamujuri&layout=compact&card_width=390&theme=midnight-purple&hide_border=true&bg_color=1f1f2e&title_color=FF6BB5&text_color=c9d1d9&border_radius=12'
           path: dist/languages.svg
           fail_on_error: 'true'
 
@@ -48,6 +48,21 @@ jobs:
           token: ${{ github.token }}
           theme: radical
           output_path: dist/trophies.svg
+
+      - name: Arrange trophies in two rows of four
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          ET.register_namespace("", "http://www.w3.org/2000/svg")
+          tree = ET.parse("dist/trophies.svg")
+          root = tree.getroot()
+          panels = root.findall("{http://www.w3.org/2000/svg}svg")
+          if len(panels) == 8:
+              root.attrib.update(width="490", height="240", viewBox="0 0 490 240")
+              for i, panel in enumerate(panels):
+                  panel.attrib.update(x=str(i % 4 * 125), y=str(i // 4 * 125))
+              tree.write("dist/trophies.svg", encoding="utf-8")
+          PY
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
