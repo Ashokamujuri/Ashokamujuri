@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ashok%20Amujuri&fontSize=60&fontColor=fff&fontAlignY=40&desc=AI%20%26%20ML%20Engineer%2C%20Full%20Stack%20Developer&descSize=18&descAlignY=60&animation=twinkling" width="100%"/>
+<img src="assets/header.svg" alt="Ashok Amujuri — AI &amp; ML Engineer, Full Stack Developer" width="100%"/>
 
 <br/>
 
@@ -47,8 +47,8 @@ ashok = {
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-1f1f2e?style=for-the-badge&logo=github&logoColor=FF6BB5)](https://github.com/Ashokamujuri)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f1f2e?style=for-the-badge&logo=linkedin&logoColor=FF6BB5)](https://www.linkedin.com/in/ashok-amujuri-75b220326/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1f1f2e?style=for-the-badge&logo=leetcode&logoColor=FF6BB5)](https://leetcode.com/u/0itEGwNnRd/)
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/ashok-amujuri-75b220326/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1f1f2e?style=for-the-badge&logo=leetcode&logoColor=FF6BB5)](https://leetcode.com/u/ashok_265/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1f1f2e?style=for-the-badge&logo=vercel&logoColor=FF6BB5)](https://my-portfolio-gamma-snowy-73.vercel.app/)
 
 </div>
@@ -68,7 +68,7 @@ ashok = {
 ![JavaScript](https://img.shields.io/badge/JavaScript-1f1f2e?style=for-the-badge&logo=javascript&logoColor=FF6BB5)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1f1f2e?style=for-the-badge&logo=typescript&logoColor=FF6BB5)
 ![HTML5](https://img.shields.io/badge/HTML5-1f1f2e?style=for-the-badge&logo=html5&logoColor=FF6BB5)
-![CSS3](https://img.shields.io/badge/CSS3-1f1f2e?style=for-the-badge&logo=css3&logoColor=FF6BB5)
+![CSS3](https://img.shields.io/badge/CSS3-1f1f2e?style=for-the-badge&logo=css&logoColor=FF6BB5)
 
 **— Frontend —**
 
@@ -97,7 +97,7 @@ ashok = {
 
 ![Git](https://img.shields.io/badge/Git-1f1f2e?style=for-the-badge&logo=git&logoColor=FF6BB5)
 ![GitHub](https://img.shields.io/badge/GitHub-1f1f2e?style=for-the-badge&logo=github&logoColor=FF6BB5)
-![VS Code](https://img.shields.io/badge/VS_Code-1f1f2e?style=for-the-badge&logo=visual-studio-code&logoColor=FF6BB5)
+![VS Code](assets/vscode.svg)
 ![Postman](https://img.shields.io/badge/Postman-1f1f2e?style=for-the-badge&logo=postman&logoColor=FF6BB5)
 
 **— Core Strengths —**
@@ -128,17 +128,16 @@ ashok = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ashokamujuri&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=1f1f2e&title_color=FF6BB5&icon_color=FF6BB5&text_color=c9d1d9&ring_color=FF6BB5&count_private=true&include_all_commits=true&border_radius=12" height="165"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashokamujuri&layout=compact&theme=midnight-purple&hide_border=true&bg_color=1f1f2e&title_color=FF6BB5&text_color=c9d1d9&border_radius=12" height="165"/>
+<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/stats.svg" alt="Ashok’s public GitHub statistics" width="55%"/>
+<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/languages.svg" alt="Most used languages in public repositories" width="42%"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ashokamujuri&theme=midnight-purple&hide_border=true&background=1f1f2e&ring=FF6BB5&fire=FF6BB5&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF6BB5&sideLabels=FF6BB5&dates=8b949e&border_radius=12" width="500"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ashokamujuri&theme=midnight-purple&hide_border=true&background=1f1f2e&ring=FF6BB5&fire=FF6BB5&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF6BB5&sideLabels=FF6BB5&dates=8b949e&border_radius=12" alt="GitHub contribution streak" width="500"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashokamujuri&bg_color=1f1f2e&color=FF6BB5&line=FF6BB5&point=ffffff&area_color=FF6BB5&area=true&hide_border=true&radius=12" width="96%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashokamujuri&bg_color=1f1f2e&color=FF6BB5&line=FF6BB5&point=ffffff&area_color=FF6BB5&area=true&hide_border=true&radius=12" alt="Recent GitHub contribution graph" width="96%"/>
 
 </div>
 
@@ -148,7 +147,7 @@ ashok = {
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Ashokamujuri&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=2&column=4"/>
+<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/trophies.svg" alt="Ashok’s GitHub trophies" width="100%"/>
 
 </div>
 
@@ -158,7 +157,7 @@ ashok = {
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/0itEGwNnRd?theme=dark&font=Karma"/>
+<a href="https://leetcode.com/u/ashok_265/"><img src="https://leetcard.jacoblin.cool/ashok_265?theme=dark&font=Karma" alt="ashok_265 on LeetCode"/></a>
 
 </div>
 
@@ -167,7 +166,7 @@ ashok = {
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/github-contribution-grid-snake-dark.svg" alt="Snake animation of Ashok’s GitHub contributions">
 </p>
 
 ---
@@ -190,7 +189,7 @@ ashok = {
 
 <a href="https://github.com/Ashokamujuri">GitHub</a> •
 <a href="https://www.linkedin.com/in/ashok-amujuri-75b220326/">LinkedIn</a> •
-<a href="https://leetcode.com/u/0itEGwNnRd/">LeetCode</a> •
+<a href="https://leetcode.com/u/ashok_265/">LeetCode</a> •
 <a href="https://my-portfolio-gamma-snowy-73.vercel.app/">Portfolio</a>
 
 <br/><br/>
@@ -205,6 +204,6 @@ I'm always excited to collaborate on innovative projects, AI solutions, and impa
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&text=Keep+Learning.+Keep+Building.+Keep+Growing.+🚀&fontSize=16&fontColor=fff&fontAlignY=65&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&text=Keep+Learning.+Keep+Building.+Keep+Growing.+🚀&fontSize=16&fontColor=fff&fontAlignY=65&animation=twinkling" alt="Keep Learning. Keep Building. Keep Growing." width="100%"/>
 
 </div>

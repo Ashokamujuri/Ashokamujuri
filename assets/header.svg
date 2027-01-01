@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="220" viewBox="0 0 854 220" role="img" aria-labelledby="name subtitle">
+  <title id="name">Ashok Amujuri</title>
+  <desc id="subtitle">AI &amp; ML Engineer, Full Stack Developer</desc>
+  <defs>
+    <linearGradient id="wave" x2="1" y2=".35">
+      <stop stop-color="#493aba"/>
+      <stop offset=".54" stop-color="#7b3db7"/>
+      <stop offset="1" stop-color="#ce397f"/>
+    </linearGradient>
+    <path id="star" d="M0 -6Q0 0 6 0Q0 0 0 6Q0 0 -6 0Q0 0 0 -6" fill="#fff"/>
+  </defs>
+  <path fill="#ff6bb5" opacity=".43" d="M0 0H854V187C530 80 311 288 0 186Z"/>
+  <path fill="#9556df" opacity=".65" d="M0 0H854V160C661 261 275 104 0 207Z"/>
+  <path fill="url(#wave)" d="M0 0H854V152C613 112 348 252 0 173Z"/>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink" opacity=".8">
+    <use xlink:href="#star" x="107" y="70"/>
+    <use xlink:href="#star" x="700" y="109"/>
+    <use xlink:href="#star" x="759" y="47"/>
+    <use xlink:href="#star" x="177" y="143"/>
+    <animate attributeName="opacity" values=".85;.27;.85" dur="4s" repeatCount="indefinite"/>
+  </g>
+  <g fill="#fff" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <text x="427" y="91" font-size="60" font-weight="700" letter-spacing="-1.6">Ashok Amujuri</text>
+    <text x="427" y="131" font-size="20" font-weight="500">AI &amp; ML Engineer, Full Stack Developer</text>
+  </g>
+</svg>
