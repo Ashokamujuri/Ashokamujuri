@@ -11,8 +11,6 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=Ashokamujuri&color=FF6BB5&style=flat-square&label=Profile+Views)](https://github.com/Ashokamujuri)
 &nbsp;
 [![GitHub followers](https://img.shields.io/github/followers/Ashokamujuri?label=Followers&style=flat-square&color=FF6BB5&labelColor=1f1f2e)](https://github.com/Ashokamujuri?tab=followers)
-&nbsp;
-[![GitHub stars](https://img.shields.io/github/stars/Ashokamujuri?label=Total%20Stars&style=flat-square&color=FF6BB5&labelColor=1f1f2e)](https://github.com/Ashokamujuri)
 
 </div>
 
@@ -76,11 +74,6 @@ ashok = {
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1f1f2e?style=for-the-badge&logo=tailwind-css&logoColor=FF6BB5)
 ![Vite](https://img.shields.io/badge/Vite-1f1f2e?style=for-the-badge&logo=vite&logoColor=FF6BB5)
 
-**— Backend —**
-
-![Node.js](https://img.shields.io/badge/Node.js-1f1f2e?style=for-the-badge&logo=node.js&logoColor=FF6BB5)
-![Express.js](https://img.shields.io/badge/Express.js-1f1f2e?style=for-the-badge&logo=express&logoColor=FF6BB5)
-
 **— AI / Machine Learning —**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-1f1f2e?style=for-the-badge&logo=tensorflow&logoColor=FF6BB5)
@@ -90,7 +83,6 @@ ashok = {
 
 **— Databases —**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-1f1f2e?style=for-the-badge&logo=mongodb&logoColor=FF6BB5)
 ![MySQL](https://img.shields.io/badge/MySQL-1f1f2e?style=for-the-badge&logo=mysql&logoColor=FF6BB5)
 
 **— Tools & Platforms —**
@@ -98,15 +90,12 @@ ashok = {
 ![Git](https://img.shields.io/badge/Git-1f1f2e?style=for-the-badge&logo=git&logoColor=FF6BB5)
 ![GitHub](https://img.shields.io/badge/GitHub-1f1f2e?style=for-the-badge&logo=github&logoColor=FF6BB5)
 ![VS Code](assets/vscode.svg)
-![Postman](https://img.shields.io/badge/Postman-1f1f2e?style=for-the-badge&logo=postman&logoColor=FF6BB5)
 
 **— Core Strengths —**
 
 ![AI](https://img.shields.io/badge/Artificial_Intelligence-FF6BB5?style=for-the-badge&labelColor=1f1f2e)
 ![ML](https://img.shields.io/badge/Machine_Learning-FF6BB5?style=for-the-badge&labelColor=1f1f2e)
-![Full Stack](https://img.shields.io/badge/Full_Stack_Dev-FF6BB5?style=for-the-badge&labelColor=1f1f2e)
 ![DSA](https://img.shields.io/badge/DSA_%26_Algorithms-FF6BB5?style=for-the-badge&labelColor=1f1f2e)
-![System Design](https://img.shields.io/badge/System_Design-FF6BB5?style=for-the-badge&labelColor=1f1f2e)
 
 </div>
 
@@ -118,39 +107,10 @@ ashok = {
 |:--|:--|:--|
 | **StudyDash** | Plan a timetable, track tasks and review weekly coding progress. The extended version adds Firebase sync and a Gemini coding assistant. | [Repo](https://github.com/Ashokamujuri/studydash) · [Extended repo](https://github.com/Ashokamujuri/studydash2) · [Demo](https://studydash-three.vercel.app/) |
 | **ArogyaFlow** | Our team's healthcare prototype connects multilingual symptom intake with hospital, pharmacy and blood bank workflows. Top 10 of 300+ teams at Local 2 Global Hack. | [Repo](https://github.com/Ashokamujuri/ArogyaFlow) · [Demo](https://arogyaflow.onrender.com/) |
-| **CivicPulse** | Report local issues with photos and GPS, flag duplicate reports and follow municipal updates on a map. | [Repo](https://github.com/Ashokamujuri/civicpulse) |
+| **CivicPulse** | Report local issues with photos and GPS, flag duplicate reports and follow municipal updates on a map. | [Repo](https://github.com/Ashokamujuri/civicpulse) · [Demo](https://civicpulse-eight-orpin.vercel.app/) |
 | **CropShield AI** | Explore simulated leaf scans, weather risks, hotspot maps and expert review in a Smart India Hackathon prototype. | [Repo](https://github.com/Ashokamujuri/sih) · [Demo](https://sih-two-umber.vercel.app/) |
 
 [Portfolio](https://my-portfolio-gamma-snowy-73.vercel.app/) · [Portfolio source](https://github.com/Ashokamujuri/MY_Portfolio) · [LeetCode](https://leetcode.com/u/ashok_265/)
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/refs/heads/output/stats.svg" alt="Ashok’s public GitHub statistics" width="49%"/>
-<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/refs/heads/output/languages.svg" alt="Most used languages in public repositories" width="49%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ashokamujuri&theme=midnight-purple&hide_border=true&background=1f1f2e&ring=FF6BB5&fire=FF6BB5&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF6BB5&sideLabels=FF6BB5&dates=8b949e&border_radius=12" alt="GitHub contribution streak" width="500"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashokamujuri&bg_color=1f1f2e&color=FF6BB5&line=FF6BB5&point=ffffff&area_color=FF6BB5&area=true&hide_border=true&radius=12" alt="Recent GitHub contribution graph" width="96%"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/refs/heads/output/trophies.svg" alt="Ashok’s GitHub trophies"/>
-
-</div>
 
 ---
 
@@ -161,14 +121,6 @@ ashok = {
 <a href="https://leetcode.com/u/ashok_265/"><img src="https://leetcard.jacoblin.cool/ashok_265?theme=dark&font=Karma" alt="ashok_265 on LeetCode"/></a>
 
 </div>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/refs/heads/output/github-contribution-grid-snake-dark.svg" alt="Snake animation of Ashok’s GitHub contributions">
-</p>
 
 ---
 
