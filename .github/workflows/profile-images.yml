@@ -39,6 +39,16 @@ jobs:
           path: dist/languages.svg
           fail_on_error: 'true'
 
+      - name: Render GitHub trophies
+        uses: ryo-ma/github-profile-trophy@43736b50a82fca73c8df1c81abb40aa03519975c
+        env:
+          GITHUB_TOKEN2: ${{ github.token }}
+        with:
+          username: ${{ github.repository_owner }}
+          token: ${{ github.token }}
+          theme: radical
+          output_path: dist/trophies.svg
+
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: profile-images
@@ -70,7 +80,7 @@ jobs:
             git fetch --depth=1 origin output
             git merge --ff-only FETCH_HEAD
           fi
-          for file in stats.svg languages.svg github-contribution-grid-snake-dark.svg; do
+          for file in stats.svg languages.svg trophies.svg github-contribution-grid-snake-dark.svg; do
             test -s "../dist/$file"
             grep -q '<svg' "../dist/$file"
             cp "../dist/$file" .
