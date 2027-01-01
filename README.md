@@ -128,8 +128,8 @@ ashok = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/stats.svg" alt="Ashok’s public GitHub statistics" width="55%"/>
-<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/languages.svg" alt="Most used languages in public repositories" width="42%"/>
+<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/stats.svg" alt="Ashok’s public GitHub statistics" width="49%"/>
+<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/languages.svg?v=2" alt="Most used languages in public repositories" width="49%"/>
 
 <br/><br/>
 
@@ -147,7 +147,7 @@ ashok = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/trophies.svg" alt="Ashok’s GitHub trophies" width="100%"/>
+<img src="https://raw.githubusercontent.com/Ashokamujuri/Ashokamujuri/output/trophies.svg?v=2" alt="Ashok’s GitHub trophies"/>
 
 </div>
 
